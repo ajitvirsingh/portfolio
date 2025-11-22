@@ -1,0 +1,10 @@
+<<<<<<< HEAD
+@import "tailwindcss";
+=======
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+>>>>>>> e697430224632846365e05d52808851479870669
+
+html, body, #__next { height: 100%; }
+body { background: #0f1724; }

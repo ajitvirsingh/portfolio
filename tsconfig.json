@@ -1,0 +1,50 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ESNext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": false,
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+<<<<<<< HEAD
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+=======
+    "jsx": "react-jsx"
+>>>>>>> e697430224632846365e05d52808851479870669
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+<<<<<<< HEAD
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
+=======
+    "**/*.tsx"
+>>>>>>> e697430224632846365e05d52808851479870669
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+<<<<<<< HEAD
+}
+=======
+}
+>>>>>>> e697430224632846365e05d52808851479870669
